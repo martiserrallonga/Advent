@@ -4,4 +4,5 @@
     <Platform Name="x86" />
   </Configurations>
   <Project Path="src/Puzzles/Puzzles.vcxproj" Id="ce4cf835-9587-4fb3-9f5a-0ab2a920aaf3" />
+  <Project Path="src/Tests/Tests.vcxproj" Id="91198634-db64-4dfe-8183-0afcd4a37a10" />
 </Solution>
