@@ -122,6 +122,9 @@
   <ItemGroup>
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="..\Input\Input.vcxproj">
+      <Project>{a5313243-5c8e-435f-9b07-89bfbb00465d}</Project>
+    </ProjectReference>
     <ProjectReference Include="..\Puzzles\Puzzles.vcxproj">
       <Project>{ce4cf835-9587-4fb3-9f5a-0ab2a920aaf3}</Project>
     </ProjectReference>
