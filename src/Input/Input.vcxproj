@@ -131,6 +131,12 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="Read.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Parse.h" />
+    <ClInclude Include="Read.h" />
+    <ClInclude Include="Result.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
