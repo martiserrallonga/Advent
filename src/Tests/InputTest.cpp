@@ -4,10 +4,10 @@
 #include <string>
 #include <vector>
 
-// input/InputTest.txt: "10", "20", "30", "40"
+// input/ReadAndParse/ReadAsVector.txt: "10", "20", "30", "40"
 TEST(Input, ReadAsVector)
 {
-    const auto values = Input::readAsVector<int>("InputTest.txt");
+    const auto values = Input::readAsVector<int>("ReadAndParse/ReadAsVector.txt");
     ASSERT_TRUE(values.has_value()) << values.error().message;
 
     EXPECT_EQ(values.value(), (std::vector<int>{ 10, 20, 30, 40 }));
